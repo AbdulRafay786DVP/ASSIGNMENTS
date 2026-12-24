@@ -1,87 +1,42 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f7ff;
+    margin: 20px;
+}
 
-video {
-    width: 50%;
-    height: 400px;
-    border: 3px solid black;
-    border-radius: 10px;
-}
-video {
-position: absolute left;
-}
-.footer {
-    background-color: #222;
-    color: white;
+h1 {
+    color: #123c69;
     text-align: center;
-    padding: 20px;
-    margin-top: 30px;
-    border-radius: 10px;
+    margin-bottom: 25px;
 }
 
-.footer p {
-    margin: 10px;
-    font-size: 16px;
-}
-.navbar {
-    background-color: #161616;
-    color: white;
-    padding: 15px 25px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-radius: 10px;
+table {
+    border-collapse: separate;
+    border-spacing: 4px;
+    margin: auto;
 }
 
-.nav-links a {
-    color: white;
-    text-decoration: none;
-    margin-left: 20px;
+td {
+    width: 75px;
+    height: 70px;
+    text-align: center;
+    vertical-align: middle;
+    border: 2px solid #333;
+    border-radius: 8px;
+    background-color: #ffffff;
+    font-size: 11px;
+    transition: 0.2s;
 }
 
-.nav-links a:hover {
-    color: red;
-}
-.video-info {
-    padding: 15px;
-}
-
-.video-info p {
-    color: #555;
-    font-size: 16px;
+td b {
+    display: block;
+    font-size: 20px;
+    color: #123c69;
+    margin: 3px;
 }
 
-.video-info button {
-    background-color: red;
-    color: white;
-    padding: 10px 20px;
-    border: none;
-    border-radius: 5px;
+td:hover {
+    background-color: #d9ecff;
+    transform: scale(1.05);
     cursor: pointer;
-}
-
-.video-info button:hover {
-    background-color: darkred;
-}
-.footer-links a {
-    color: white;
-    text-decoration: none;
-    margin: 10px;
-}
-
-.footer-links a:hover {
-    color: red;
-}
-video {
-    max-width: 100%;
-    height: auto;
-}
-
-@media (max-width: 600px) {
-    .navbar {
-        flex-direction: column;
-        gap: 15px;
-    }
-
-    .nav-links a {
-        margin: 5px;
-    }
 }
